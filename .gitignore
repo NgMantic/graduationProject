@@ -1,15 +1,23 @@
 # Python
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
+*.py[codz]
+*$py.class
 *.egg-info/
+
+# Environments
 .venv/
 venv/
+env/
+ENV/
+.env
+.envrc
 
 # IDE
 .vscode/
 .idea/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
 
 # System
 .DS_Store
@@ -18,6 +26,12 @@ Thumbs.db
 # Logs and temp
 *.log
 *.tmp
+tempCodeRunnerFile.py
+
+# Build artifacts
+build/
+dist/
+site/
 
 # Large training artifacts (keep out of GitHub)
 outputs/
@@ -30,7 +44,7 @@ plots/
 *.pkl
 *.zip
 
-# Optional local data
+# Optional local/raw data
 data/train.csv
 data/test.csv
 data/ohiot1dm_raw/
