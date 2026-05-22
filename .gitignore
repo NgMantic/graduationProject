@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# System
+.DS_Store
+Thumbs.db
+
+# Logs and temp
+*.log
+*.tmp
+
+# Large training artifacts (keep out of GitHub)
+outputs/
+plots/
+*.pth
+*.pt
+*.ckpt
+*.npy
+*.npz
+*.pkl
+*.zip
+
+# Optional local data
+data/train.csv
+data/test.csv
+data/ohiot1dm_raw/

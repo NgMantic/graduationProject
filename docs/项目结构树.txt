@@ -1,0 +1,53 @@
+tp/
+├─ quickstart.py
+├─ preprocess_brist1d.py
+├─ build_sequence_data.py
+├─ train_glucose_model.py
+├─ mamba_glucose_model.py
+├─ clarke_error_grid.py
+├─ cross_dataset_ohio.py
+├─ ohio_fast_train.py
+├─ run_bimamba_seq.py
+├─ run_baselines.py
+├─ run_ablation.py
+├─ plot_train.py
+├─ README(3).md
+├─ data/
+│  ├─ train.csv
+│  ├─ test.csv
+│  ├─ activities.txt
+│  ├─ preprocessor_state.pkl
+│  ├─ X_train.npy
+│  ├─ y_train.npy
+│  ├─ X_val.npy
+│  ├─ y_val.npy
+│  ├─ X_test.npy
+│  ├─ y_test.npy
+│  ├─ X_train_seq.npy
+│  ├─ X_val_seq.npy
+│  ├─ X_test_seq.npy
+│  ├─ sequence_meta.json
+│  ├─ ohiot1dm_raw/
+│  │  └─ *.xml
+│  └─ ohiot1dm/
+│     ├─ X_train.npy
+│     ├─ X_val.npy
+│     ├─ X_test.npy
+│     ├─ y_train.npy
+│     ├─ y_val.npy
+│     ├─ y_test.npy
+│     ├─ X_train_aligned.npy
+│     ├─ X_val_aligned.npy
+│     ├─ X_test_aligned.npy
+│     ├─ scaler.pkl
+│     └─ meta.json
+└─ outputs/
+   ├─ training_*/
+   │  ├─ best_model.pth
+   │  ├─ training_history.csv
+   │  ├─ training_summary.json
+   │  └─ config.json
+   ├─ baseline_comparison/
+   ├─ ohio_cross_validation/
+   ├─ ablation*/
+   └─ clarke_analysis/
